@@ -1,0 +1,9 @@
+Code :
+list1 = [6,3,7,4]
+list2 = [6,8,3,2]
+list1.sort()
+list2.sort()
+result = [x + y for x, y in zip(list1, list2)]
+print(result)
+Résultat :
+[5, 7, 12, 15]
